@@ -2,7 +2,7 @@
 
 `school-report-writer` 是一个中文 Agent Skill，帮助你根据学校的 Word 模板、教师批注和项目资料，撰写或整理可编辑的实验报告、课程设计报告和实训报告。
 
-[下载技能包](https://github.com/Ych-2005/school-report-writer/releases/latest/download/school-report-writer.zip) · [查看技能说明](skills/school-report-writer/SKILL.md)
+[下载技能包](https://github.com/Ych-2005/school-report-writer/releases/latest/download/school-report-writer.zip) · [查看技能说明](skills/school-report-writer/SKILL.md) · [MIT 许可证](LICENSE)
 
 ## 在 Codex 中安装
 
